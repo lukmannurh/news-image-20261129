@@ -73,3 +73,11 @@ fakta yang sudah dilaporkan pagi itu saja, tanpa spekulasi hasil.
 | Versi | Waktu | Hasil | Slot sisa |
 |-------|-------|-------|-----------|
 | —     | —     | Belum ada submission | 6 hari ini / 40 total |
+
+## Submission
+
+- Submission: 01a22566-c49b-7027-b0ac-35f22fea3241
+- Commit: edae15ae2809b575f31b7ef8e53127df73c8cce3
+- Repo: https://github.com/lukmannurh/news-image-20261129
+- Claim code: AF-0FZE5-NRNRS-0YST0-CPJA4
+- Submitted: 2026-11-29T03:43:59.456Z (parent pipeline)
