@@ -117,3 +117,11 @@ fakta yang sudah dilaporkan pagi itu saja, tanpa spekulasi hasil.
   Catatan: ini juri tiruan untuk memilih varian, bukan prediksi rank.
 - Keputusan submit: YA — v2 jelas lebih baik dari v1 (Force_Last: v2
   menggantikan v1 sebagai entri yang dihitung).
+
+## Submission
+
+- Submission: 01a22a4a-74e1-72f9-b925-4d28b85e80eb
+- Commit: c1597e27df37489609fd85c23532fd733e62e6e2
+- Repo: https://github.com/lukmannurh/news-image-20261129
+- Claim code: AF-52MM4-52KM4-KDKY4-SFJGS
+- Submitted: 2026-11-30T02:31:10.015Z (parent pipeline)
