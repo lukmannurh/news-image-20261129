@@ -3,7 +3,8 @@
 
 Every story below was first reported on Sunday 29 November 2026 (morning
 briefs / Reuters schedule of that day) or happened that day:
-- Spain snap general election: polling day, 29 Nov.
+- Spain snap general election: results — PP wins 133 seats, right bloc
+  187/350 majority; Sánchez concedes, Feijóo to be PM (v2, 30 Nov).
 - Taiwan local elections + nuclear referendum: results reported 29 Nov.
 - Hormuz tankers / Strait of Hormuz statements: reported 29 Nov.
 - Kunar school blast, LA quake, Netanyahu-Eisenkot talks, Davis Cup semi:
@@ -126,15 +127,17 @@ def main():
     ly0, ly1 = 206, 372
     d.rounded_rectangle([M, ly0, W - M, ly1], radius=10, fill=NAVY)
     f_chip = font(SANS_B, 20)
-    f_lead_h = font(SERIF_B, 38)
     f_lead_b = font(SANS, 23)
     d.rounded_rectangle([M + 20, ly0 + 16, M + 300, ly0 + 48], radius=6, fill=RED)
-    d.text((M + 160, ly0 + 32), "SPAIN  ·  ELECTION DAY", font=f_chip,
+    d.text((M + 160, ly0 + 32), "SPAIN  ·  PP WINS", font=f_chip,
            fill=(255, 255, 255), anchor="mm")
-    d.text((M + 20, ly0 + 58), "SPAIN VOTES IN A SNAP ELECTION",
+    lead_head = "PP WINS SPAIN AS SÁNCHEZ CONCEDES"
+    # Shrink to fit before the ballot icon (icon starts at W-M-112).
+    f_lead_h = fit_font(d, SERIF_B, 38, lead_head, W - M - 112 - 12 - (M + 20))
+    d.text((M + 20, ly0 + 58), lead_head,
            font=f_lead_h, fill=(255, 255, 255))
-    body = ("38.7 million voters choose 350 Congress seats — 176 for a "
-            "majority — as PM Pedro Sánchez seeks to stay in power.")
+    body = ("PP wins 133 seats, PSOE 115, Vox 52. Right bloc 187 of 350 — "
+            "above the 176 majority. Feijóo to be PM.")
     y = ly0 + 106
     for line in wrap(d, body, f_lead_b, W - 2 * M - 140):
         d.text((M + 20, y), line, font=f_lead_b, fill=(225, 228, 235))

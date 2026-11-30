@@ -81,3 +81,39 @@ fakta yang sudah dilaporkan pagi itu saja, tanpa spekulasi hasil.
 - Repo: https://github.com/lukmannurh/news-image-20261129
 - Claim code: AF-0FZE5-NRNRS-0YST0-CPJA4
 - Submitted: 2026-11-29T03:43:59.456Z (parent pipeline)
+
+## v2 (30 Nov 2026 ~09:30 WIB) — Spain election RESULT
+
+### Perubahan vs v1
+- Lead story Spanyol: chip "SPAIN · ELECTION DAY" → "SPAIN · PP WINS";
+  headline "SPAIN VOTES IN A SNAP ELECTION" → "PP WINS SPAIN AS SÁNCHEZ
+  CONCEDES"; body → "PP wins 133 seats, PSOE 115, Vox 52. Right bloc 187
+  of 350 — above the 176 majority. Feijóo to be PM."
+- Fakta dari brief v2 (~/workspace/makefun/news-image-20261129-v2-brief.md,
+  terverifikasi 30 Nov pagi via RTVE/Kemendagri Spanyol, ~98,3% terhitung,
+  provisional): PP 133, PSOE 115, Vox 52, UPN 2; blok kanan 187/350;
+  Sánchez mengakui kekalahan; partisipasi ~79%.
+- Panel lain TIDAK berubah (Taiwan sudah benar; Hormuz, Kunar, California,
+  Israel, Davis Cup seperti v1).
+- Perbaikan layout: headline di-fit agar muat sebelum ikon ballot
+  (fit_font, maks 824 px) — run pertama headline terpotong di tepi kanan,
+  diperbaiki dan dicek visual ulang.
+
+### Grading (uji lokal v2)
+- `draw_news.py` dua run: byte identik
+  sha256 `971c0ec1d6869491bd4dec8c23f25847595db067b1e83d938ea04f20296ee97a`
+- `main.ts` dua run: identik, sha256 sama, 132.134 byte, 1024x1024 PNG
+  (< 1 MiB).
+- Cek visual: headline lengkap, tidak terpotong, tidak menabrak ikon; body
+  2 baris muat di kotak lead; semua panel lain utuh.
+
+### Mock-judge (v2 vs v1, pairwise)
+- Verdict: **v2 MENANG**. Alasan: kompetisi meminta gambar yang paling
+  baik merangkum berita 29 Nov; lead v1 "polling day" (hasil belum ada),
+  v2 melaporkan hasil yang sudah diputuskan dengan angka kursi
+  terverifikasi — strictly lebih informatif untuk hari yang sama. Juri
+  (z-ai/glm-5.3-flash) tidak punya news feed dan menilai dari isi gambar
+  saja — headline hasil lebih kuat dari headline "pemilu hari ini".
+  Catatan: ini juri tiruan untuk memilih varian, bukan prediksi rank.
+- Keputusan submit: YA — v2 jelas lebih baik dari v1 (Force_Last: v2
+  menggantikan v1 sebagai entri yang dihitung).
